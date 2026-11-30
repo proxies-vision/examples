@@ -26,7 +26,7 @@ Targeting goes into the username:
 |---|---|
 | `USER` | any country |
 | `USER-country-de` | Germany |
-| `USER-country-us-city-NewYork` | one city |
+| `USER-country-us-city-newyork` | one city |
 | `USER-country-gb-asn-2856` | one network (AS number) |
 | `USER-country-fr-session-job1-lifetime-30` | same exit for 30 minutes (use a sticky port) |
 
