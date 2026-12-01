@@ -54,6 +54,8 @@ Targeting goes into the username:
 - **SOCKS5 and DNS.** Use `socks5h://` so the proxy resolves hostnames. [SOCKS5 vs HTTP](https://proxies.vision/blog/socks5-vs-http-proxy?utm_source=github&utm_medium=examples&utm_campaign=examples-repo)
 - **Rotating with keep-alive.** A new exit comes with a new connection. Clients that reuse connections keep the same exit.
 
+To check a proxy and get a plain explanation when it fails, use [proxy-probe](https://github.com/proxies-vision/proxy-probe).
+
 More fixes: [proxy error guides](https://proxies.vision/blog?utm_source=github&utm_medium=examples&utm_campaign=examples-repo) and [help](https://proxies.vision/help?utm_source=github&utm_medium=examples&utm_campaign=examples-repo).
 
 ## License
